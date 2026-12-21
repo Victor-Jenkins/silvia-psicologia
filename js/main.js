@@ -261,7 +261,7 @@ function handleForm(e) {
   const message = document.getElementById('message').value.trim();
 
   const text = `Hola Silvia, soy ${name} (${email}).%0A%0A${encodeURIComponent(message)}`;
-  window.open(`https://wa.me/34640233647?text=${text}`, '_blank');
+  window.open(`https://wa.me/34640223447?text=${text}`, '_blank');
   return false;
 }
 // Dark mode toggle
